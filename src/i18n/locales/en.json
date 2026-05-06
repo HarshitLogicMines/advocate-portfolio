@@ -1,0 +1,125 @@
+{
+  "app": {
+    "brandInitial": "A",
+    "brandName": "Advocate Aryan Pratap Singh",
+    "brandMeta": "Rajasthan High Court | Senior Advocate",
+    "menu": "Open menu",
+    "homeAria": "Home page",
+    "navigationAria": "Primary navigation",
+    "themeLight": "Switch to light mode",
+    "themeDark": "Switch to dark mode",
+    "language": "Language",
+    "selectLanguage": "Select language",
+    "consultation": "Book Consultation"
+  },
+  "languages": {
+    "hi": "हिन्दी",
+    "en": "English"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "cases": "Key Cases",
+    "blog": "Blog",
+    "media": "Media",
+    "contact": "Contact Us"
+  },
+  "home": {
+    "eyebrow": "Experienced representation before the Rajasthan High Court",
+    "title": "Calm, strategic, and trusted advocacy for complex legal matters.",
+    "copy": "Advocate Aryan Pratap Singh brings 15-20 years of focused practice across criminal, civil, family, corporate, and cyber law, delivering confidential and outcome-driven legal solutions.",
+    "primaryCta": "Get Consultation",
+    "secondaryCta": "View Services",
+    "imageAlt": "Consultation chamber of a Rajasthan High Court lawyer",
+    "trustTitle": "Justice, confidentiality, and clear advice",
+    "trustText": "Every matter is handled with preparation, factual discipline, and legal precision.",
+    "drawerText": "15-20 years of experience in litigation, advisory, and strategic representation.",
+    "stats": [
+      { "value": "18+", "label": "Years Experience" },
+      { "value": "1200+", "label": "Matters Handled" },
+      { "value": "24h", "label": "Urgent Counsel" }
+    ]
+  },
+  "about": {
+    "eyebrow": "Our Story",
+    "title": "A balance of experience, discipline, and sensitive legal counsel.",
+    "copy": "With extensive experience practicing before the Rajasthan High Court, we have cultivated a sophisticated and rigorous approach to the complexities of the legal system. Our practice is built on a foundation of meticulous litigation strategy and an exhaustive analysis of documentary evidence, ensuring that every detail is leveraged to our clients' advantage. We pride ourselves on our mastery of cross-examination and persuasive courtroom presentation, skills honed through years of representing diverse interests in high-stakes environments.",
+    "credentials": [
+      { "icon": "mdi-school-outline", "title": "Legal Education", "text": "LL.B. with advanced study in constitutional law." },
+      { "icon": "mdi-bank-outline", "title": "Court Experience", "text": "Regular practice before the Rajasthan High Court, district courts, and tribunals." },
+      { "icon": "mdi-shield-check-outline", "title": "Confidential Strategy", "text": "Strict confidentiality for documents and communication in sensitive matters." },
+      { "icon": "mdi-handshake-outline", "title": "Solution Focused", "text": "Practical guidance across litigation, negotiation, and compliance." },
+      { "icon": "mdi-account-group-outline", "title": "Client Centric", "text": "Empathetic and clear communication to empower clients." }
+    ]
+  },
+  "services": {
+    "eyebrow": "Practice Areas",
+    "title": "Comprehensive legal practice for personal, family, and business needs.",
+    "items": [
+      { "icon": "mdi-handcuffs", "title": "Criminal Lawyer", "text": "Strategic representation in bail, trial, appeals, and serious criminal defence." },
+      { "icon": "mdi-family-tree", "title": "Family Lawyer", "text": "Sensitive counsel for divorce, custody, maintenance, and family settlements." },
+      { "icon": "mdi-security-network", "title": "IT & Cyber Security", "text": "Cybercrime, data breach, digital evidence and online reputation matters." },
+      { "icon": "mdi-file-document-edit-outline", "title": "Civil Lawyer", "text": "Strong case preparation for contracts, injunctions, recovery, and civil disputes." },
+      { "icon": "mdi-domain", "title": "Corporate Lawyer", "text": "Support for company advisory, compliance, director disputes, and commercial agreements." },
+      { "icon": "mdi-home-city-outline", "title": "Property Lawyer", "text": "Title checks, possession, registration, tenancy, land dispute resolution, and property tax assessment." },
+      { "icon": "mdi-scale-balance", "title": "Supreme Court Lawyer", "text": "Experienced presentation in SLPs, constitutional issues, appeals, and writ petitions." },
+      { "icon": "mdi-finance", "title":"Banking and Finance", "text": "Legal support for loan disputes, recovery, financial compliance, and debt restructuring." }
+    ]
+  },
+  "cases": {
+    "eyebrow": "Key Cases",
+    "title": "Case handling built on facts, strategy, and persuasive courtroom presentation.",
+    "items": [
+      { "year": "2026", "title": "Urgent Relief in Corporate Fraud", "summary": "Financial documents, email trails, and board decisions were reviewed rapidly to prepare a strong case for interim protection.", "outcome": "The client avoided immediate operational disruption and gained a clear basis for negotiation." },
+      { "year": "2025", "title": "Property Ownership Dispute", "summary": "Three generations of records, revenue documents, and possession evidence were organized into a precise civil claim.", "outcome": "A crucial interim order was obtained and the property position remained protected." },
+      { "year": "2024", "title": "Cyber Reputation Protection", "summary": "Platform notices, police complaint, and court action were coordinated in an online defamation and digital misuse matter.", "outcome": "Objectionable content was removed and future misuse was restrained." },
+      { "year": "2023", "title": "Family Settlement in High-Value Divorce", "summary": "Financial disclosures, custody considerations, and legal rights were balanced to negotiate a confidential settlement.", "outcome": "A fair agreement was reached without protracted litigation, preserving family dignity." },
+      { "year": "2022", "title": "Criminal Appeal in Complex Fraud Case", "summary": "Grounds of appeal were meticulously developed from trial records, legal errors, and evidentiary issues.", "outcome": "The appeal was allowed with a significant reduction in sentence, demonstrating the importance of appellate advocacy." },
+      { "year": "2021", "title": "Criminal Appeal in Complex Fraud Case", "summary": "Grounds of appeal were meticulously developed from trial records, legal errors, and evidentiary issues.", "outcome": "The appeal was allowed with a significant reduction in sentence, demonstrating the importance of appellate advocacy." },
+      { "year": "2018", "title": "Land Dispute Resolution through Mediation", "summary": "Historical land records, revenue documents, and possession evidence were analyzed to facilitate a successful mediation.", "outcome": "The parties reached a mutually agreeable solution without the need for prolonged litigation." },
+      { "year": "2017", "title": "Successful Defense in High-Profile Criminal Case", "summary": "A comprehensive defense strategy was developed based on a detailed analysis of evidence, witness statements, and legal precedents.", "outcome": "The client was acquitted of all charges, highlighting the effectiveness of a well-prepared defense." },
+      { "year": "2015", "title": "Land Dispute Resolution through Mediation", "summary": "Historical land records, revenue documents, and possession evidence were analyzed to facilitate a successful mediation.", "outcome": "The parties reached a mutually agreeable solution without the need for prolonged litigation." },
+      { "year": "2014", "title": "Successful Defense in High-Profile Criminal Case", "summary": "A comprehensive defense strategy was developed based on a detailed analysis of evidence, witness statements, and legal precedents.", "outcome": "The client was acquitted of all charges, highlighting the effectiveness of a well-prepared defense." }
+    ]
+  },
+  "media": {
+    "eyebrow": "Media Presence",
+    "title": "Active contribution to legal awareness and public discourse.",
+    "copy": "Through news discussions, legal seminars, and civic rights conversations, we make complex laws easier to understand in practical language.",
+    "items": [
+      { "icon": "mdi-television-classic", "title": "TV Discussions", "text": "Expert commentary on constitutional and criminal law." },
+      { "icon": "mdi-microphone-outline", "title": "Podcasts", "text": "Conversations on civil rights and legal awareness." },
+      { "icon": "mdi-account-group-outline", "title": "Seminars", "text": "Practical sessions for law students and entrepreneurs." },
+      { "icon": "mdi-newspaper", "title": "Articles", "text": "Analytical views on current legal issues." }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Receive confidential and clear legal counsel for your matter.",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "phone": "Contact No",
+    "message": "Message",
+    "submit": "Send Message",
+    "details": [
+      { "icon": "mdi-map-marker-outline", "title": "Office", "text": "Chamber 214, Rajasthan High Court Campus, Jaipur" },
+      { "icon": "mdi-phone-outline", "title": "Phone", "text": "+91 98765 43210" },
+      { "icon": "mdi-email-outline", "title": "Email", "text": "contact@aryanlegal.in" }
+    ]
+  },
+  "footer": {
+    "desc": "Providing trusted legal counsel with integrity, precision, and dedication to justice. Your rights, our mission.",
+    "sentence": "Ready to resolve your legal matters?",
+    "eyebrow": "Free Initial Consultation",
+    "subTitle": "Trusted counsel for over two decades. Speak directly with a senior advocate!",
+    "area": "Practice Area",
+    "contact": "Get in touch",
+    "quickLinks": "Quick Links",
+    "hoursTitle": "Office Hours",
+    "hours": "Monday to Saturday<br>10:00 AM to 6:30 PM",
+    "address": "Chamber 214, Rajasthan High Court Campus, Jaipur",
+    "phone": "+91 98765 43210",
+    "copyright": "© 2026 Advocate Aryan Pratap Singh. All rights reserved."
+  }
+}
